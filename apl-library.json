@@ -1,0 +1,20 @@
+{
+  "name": "betacal",
+  "package": "betacal",
+  "version": "1.0.0",
+  "title": "مكتبة betacal — مكتبة betacal للغة APL للغة APL",
+  "description": "مكتبة betacal للغة APL. كلمات عربية للغة APL تلف حزمة betacal.",
+  "entry": "betacal_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "betacal"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "betacal"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-betacal"
+}
